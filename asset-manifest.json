@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/contact-cards/static/css/main.091532f0.css",
+    "main.js": "/contact-cards/static/js/main.2ed05763.js",
+    "static/js/453.fcdd3edd.chunk.js": "/contact-cards/static/js/453.fcdd3edd.chunk.js",
+    "index.html": "/contact-cards/index.html",
+    "main.091532f0.css.map": "/contact-cards/static/css/main.091532f0.css.map",
+    "main.2ed05763.js.map": "/contact-cards/static/js/main.2ed05763.js.map",
+    "453.fcdd3edd.chunk.js.map": "/contact-cards/static/js/453.fcdd3edd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.091532f0.css",
+    "static/js/main.2ed05763.js"
+  ]
+}
